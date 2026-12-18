@@ -1,0 +1,13 @@
+[project]
+name = "tem-8k-aberration-correction"
+version = "0.1.0"
+requires-python = ">=3.11,<3.12"
+dependencies = ["numpy", "scipy", "tifffile", "matplotlib", "zospy", "requests"]
+
+[dependency-groups]
+gpu = ["cupy-cuda12x", "nvidia-cuda-runtime-cu12", "nvidia-cufft-cu12", "nvidia-cuda-nvrtc-cu12", "nvidia-nvjitlink-cu12"]
+dev = ["pytest"]
+
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

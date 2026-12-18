@@ -1,0 +1,1 @@
+{"size":8192,"pitch_mm":0.0032,"wavelength_um":0.55,"block":256,"halo":16,"batch":32,"kernel":31,"alpha":0.01,"guard_px":48,"forward_stride":112,"seed":72612}

@@ -1,0 +1,14 @@
+# Local Python environments and caches
+.venv/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+
+# Generated experiment outputs
+reports/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
